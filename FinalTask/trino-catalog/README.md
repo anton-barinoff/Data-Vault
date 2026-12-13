@@ -8,7 +8,8 @@
 3. `03_incremental_load.sql` - инкрементальная загрузка данных за конкретный день с параметром;
 4. `postgresql.properties` - связь с БД;
 5. `tpch.properties` - доступ к тестовым данным;
-6. `README.md`
+6. `data_model_diagram.png` - логическая модель данных DDS (Data Vault);
+7. `README.md`
 
 ## Требования
 * Docker и Docker Compose / Docker Desktop.
