@@ -40,7 +40,7 @@ docker run -d --name trino --network trino-net -p 8080:8080 -v "C:\PATH\trino-ca
 ### 1. Подключение к Trino через DBeaver 
 Host: localhost
 Port: 8080
-User: admin
+User: guest
 
 ### 2. Создание схемы и таблиц 
 Выполнение скрипта 01_ddl.sql
